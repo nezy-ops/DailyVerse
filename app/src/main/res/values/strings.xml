@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Daily Verse</string>
+    <string name="widget_label">Daily Verse</string>
+    <string name="widget_description">Shows today\'s Bible verse</string>
+    <string name="copy">Copy</string>
+    <string name="amen">Amen</string>
+    <string name="amen_done">Amen ✓</string>
+    <string name="daily_verse">DAILY VERSE</string>
+    <string name="tap_open">Tap to open</string>
+    <string name="read_count">Read %1$d verses</string>
+    <string name="verse_copied">Verse copied</string>
+</resources>
